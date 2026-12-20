@@ -137,7 +137,7 @@ Please follow responsible disclosure practices and do not include real credentia
 
 ## References
 
-- [OWASP Top 10 for LLM & Generative AI Apps](https://owasp.org/projects/mcp-top-10)
+- [OWASP MCP Top 10](https://owasp.org/projects/mcp-top-10)
 - [Model Context Protocol (MCP) Specification](https://modelcontextprotocol.io/)
 - [Anthropic MCP Documentation](https://docs.anthropic.com/en/docs/agents-and-tools/mcp)
 
